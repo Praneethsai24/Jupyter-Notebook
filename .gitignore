@@ -1,0 +1,13 @@
+# Ignore the environment folder (the source of your 50k files)
+venv/
+env/
+bin/
+lib/
+include/
+
+# Ignore Jupyter junk
+.ipynb_checkpoints/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
